@@ -1,4 +1,4 @@
-# Trading-PnL-Calculator
+
 # Trading P&L Calculator
 
 A beginner-friendly, console-based **Trading Profit & Loss (P&L) Calculator** developed using C++.
